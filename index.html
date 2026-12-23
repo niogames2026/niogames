@@ -854,7 +854,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .passos { background:#f0f2f5; }
         .aparelhos h2, .passos h2 { color:var(--cor-primaria); font-size:clamp(25px,3vw,34px); line-height:1.25; margin-bottom:8px; }
         .aparelhos > p { font-size:16px; color:#4b5160; margin-bottom:24px; }
-        .aparelhos-grade { max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(7,1fr); gap:12px; }
+        .aparelhos-grade { max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
         .aparelhos-grade a { display:flex; align-items:center; justify-content:center; min-height:76px; border-radius:10px; background:#1a1a2e; color:#fff; font-size:18px; font-weight:700; text-decoration:none; transition:background .2s; }
         .aparelhos-grade a:hover { background:#c42b48; }
         .aparelhos-grade a.escolhido { background:#c42b48; }
@@ -867,6 +867,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .pedido textarea[aria-invalid="true"] { border-color:#b42318; }
         .pedido-erro { min-height:22px; margin:4px 0 10px; font-size:15px; color:#b42318; }
         .pedido fieldset { border:0; padding:0; margin:0 0 20px; min-width:0; }
+        .pedido fieldset[hidden] { display:none; }
         .pedido-opcoes { display:flex; flex-wrap:wrap; gap:8px; }
         .pedido-opcoes label { position:relative; cursor:pointer; }
         .pedido-opcoes input { position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer; }
@@ -882,7 +883,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .passos li strong { display:block; font-size:19px; color:var(--cor-primaria); margin-bottom:4px; }
         .passos li span { display:block; font-size:16px; line-height:1.5; color:#4b5160; }
         @media (max-width: 768px) {
-            .aparelhos-grade { grid-template-columns:repeat(2,1fr); } .aparelhos-grade a:last-child { grid-column:1 / -1; }
+            .aparelhos-grade { grid-template-columns:repeat(2,1fr); }
             .aparelhos-grade a { min-height:64px; font-size:18px; }
             .passos ol { grid-template-columns:1fr; gap:20px; max-width:460px; }
             .passos li { display:grid; grid-template-columns:44px 1fr; column-gap:16px; }
@@ -989,12 +990,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS4%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS4</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS3%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS3</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20Xbox%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Xbox</a>
+            <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20Nintendo%20Switch%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener" data-nome="Nintendo Switch">Switch</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20controle%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Controle</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20notebook%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Notebook</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PC%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PC</a>
         </div>
         <form class="pedido" id="pedido" hidden novalidate>
             <h3 id="pedido-titulo" tabindex="-1">Aparelho: <span id="pedido-aparelho"></span></h3>
+            <fieldset id="pedido-modelo" hidden>
+                <legend class="pedido-rotulo">Qual é o seu Xbox?</legend>
+                <div class="pedido-opcoes">
+                    <label><input type="radio" name="modelo" value="Xbox 360"><span>360</span></label>
+                    <label><input type="radio" name="modelo" value="Xbox One FAT"><span>One FAT</span></label>
+                    <label><input type="radio" name="modelo" value="Xbox One S"><span>One S</span></label>
+                    <label><input type="radio" name="modelo" value="Xbox Series S"><span>Series S</span></label>
+                    <label><input type="radio" name="modelo" value="Xbox Series X"><span>Series X</span></label>
+                    <label><input type="radio" name="modelo" value="Xbox (não sei o modelo)"><span>Não sei o modelo</span></label>
+                </div>
+            </fieldset>
             <label class="pedido-rotulo" for="pedido-defeito">O que está acontecendo?</label>
             <textarea id="pedido-defeito" rows="4" maxlength="600" placeholder="Exemplo: liga, apita e desliga sozinho" aria-describedby="pedido-erro"></textarea>
             <p class="pedido-erro" id="pedido-erro" role="alert"></p>
@@ -1468,6 +1481,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         var campo = document.getElementById('pedido-defeito');
         var erro = document.getElementById('pedido-erro');
         var botoes = document.querySelectorAll('.aparelhos-grade a');
+        var modelos = document.getElementById('pedido-modelo');
         var aparelho = '';
 
         function limparErro() { erro.textContent = ''; campo.removeAttribute('aria-invalid'); }
@@ -1478,6 +1492,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 aparelho = b.dataset.nome || b.textContent.trim();
                 botoes.forEach(function (x) { x.classList.toggle('escolhido', x === b); });
                 document.getElementById('pedido-aparelho').textContent = aparelho;
+                modelos.hidden = aparelho !== 'Xbox';
                 form.hidden = false;
                 limparErro();
                 document.getElementById('pedido-titulo').focus({ preventScroll: true });
@@ -1496,7 +1511,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 return;
             }
             var causa = form.querySelector('input[name="causa"]:checked');
-            var texto = 'Olá! Vim do site e quero um orçamento.\n\n*Aparelho:* ' + aparelho +
+            var modelo = modelos.hidden ? null : form.querySelector('input[name="modelo"]:checked');
+            var texto = 'Olá! Vim do site e quero um orçamento.\n\n*Aparelho:* ' + (modelo ? modelo.value : aparelho) +
                 '\n*O que está acontecendo:* ' + defeito +
                 (causa ? '\n*Como começou:* ' + causa.value : '');
             var url = 'https://api.whatsapp.com/send/?phone=5511962318906&text=' + encodeURIComponent(texto);
