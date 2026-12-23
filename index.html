@@ -857,6 +857,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .aparelhos-grade { max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
         .aparelhos-grade a { display:flex; align-items:center; justify-content:center; min-height:76px; border-radius:10px; background:#1a1a2e; color:#fff; font-size:20px; font-weight:700; text-decoration:none; transition:background .2s; }
         .aparelhos-grade a:hover { background:#c42b48; }
+        .aparelhos-grade a.escolhido { background:#c42b48; }
+        .pedido { max-width:640px; margin:24px auto 0; padding:24px 20px; background:#f3f5f9; border-radius:12px; text-align:left; scroll-margin-top:130px; }
+        .pedido[hidden] { display:none; }
+        .pedido h3 { font-size:21px; color:#1a1a2e; margin-bottom:16px; outline:none; }
+        .pedido-rotulo { display:block; font-size:17px; font-weight:600; color:#1a1a2e; margin-bottom:8px; }
+        .pedido-rotulo small { font-size:15px; font-weight:400; color:#4b5160; }
+        .pedido textarea { width:100%; box-sizing:border-box; padding:12px; border:1px solid #8a91a1; border-radius:8px; font:inherit; font-size:16px; line-height:1.45; color:#1a1a2e; background:#fff; resize:vertical; }
+        .pedido textarea[aria-invalid="true"] { border-color:#b42318; }
+        .pedido-erro { min-height:22px; margin:4px 0 10px; font-size:15px; color:#b42318; }
+        .pedido fieldset { border:0; padding:0; margin:0 0 20px; min-width:0; }
+        .pedido-opcoes { display:flex; flex-wrap:wrap; gap:8px; }
+        .pedido-opcoes label { position:relative; cursor:pointer; }
+        .pedido-opcoes input { position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer; }
+        .pedido-opcoes span { display:flex; align-items:center; min-height:44px; box-sizing:border-box; padding:8px 14px; border:1px solid #8a91a1; border-radius:8px; background:#fff; color:#1a1a2e; font-size:16px; }
+        .pedido-opcoes input:checked + span { background:#1a1a2e; border-color:#1a1a2e; color:#fff; }
+        .pedido textarea:focus-visible, .pedido-opcoes input:focus-visible + span, .pedido button:focus-visible { outline:3px solid #1d4ed8; outline-offset:2px; }
+        .pedido button { width:100%; min-height:52px; border:0; border-radius:8px; background:#25d366; color:#0c2b17; font:inherit; font-size:18px; font-weight:700; cursor:pointer; }
+        .pedido-nota { margin-top:10px; font-size:15px; color:#4b5160; text-align:center; }
         .aparelhos-grade a:focus-visible { outline:3px solid #1d4ed8; outline-offset:3px; }
         .passos ol { max-width:1100px; margin:28px auto 0; padding:0; list-style:none; counter-reset:p; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:left; }
         .passos li { counter-increment:p; }
@@ -965,17 +983,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <section class="aparelhos" id="aparelho">
         <h2>Qual aparelho está com problema?</h2>
-        <p>Toque nele e conte o defeito no WhatsApp.</p>
+        <p>Toque no aparelho e conte o que aconteceu.</p>
         <div class="aparelhos-grade">
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS5%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS5</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS4%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS4</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS3%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS3</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20Xbox%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Xbox</a>
-            <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20Nintendo%20Switch%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Switch</a>
+            <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20Nintendo%20Switch%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener" data-nome="Nintendo Switch">Switch</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20controle%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Controle</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20notebook%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">Notebook</a>
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PC%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PC</a>
         </div>
+        <form class="pedido" id="pedido" hidden novalidate>
+            <h3 id="pedido-titulo" tabindex="-1">Aparelho: <span id="pedido-aparelho"></span></h3>
+            <label class="pedido-rotulo" for="pedido-defeito">O que está acontecendo?</label>
+            <textarea id="pedido-defeito" rows="4" maxlength="600" placeholder="Exemplo: liga, apita e desliga sozinho" aria-describedby="pedido-erro"></textarea>
+            <p class="pedido-erro" id="pedido-erro" role="alert"></p>
+            <fieldset>
+                <legend class="pedido-rotulo">Como o problema começou? <small>(opcional)</small></legend>
+                <div class="pedido-opcoes">
+                    <label><input type="radio" name="causa" value="Parou do nada"><span>Parou do nada</span></label>
+                    <label><input type="radio" name="causa" value="Caiu ou bateu"><span>Caiu ou bateu</span></label>
+                    <label><input type="radio" name="causa" value="Molhou"><span>Molhou</span></label>
+                    <label><input type="radio" name="causa" value="Queda de energia"><span>Queda de energia</span></label>
+                    <label><input type="radio" name="causa" value="Depois de outro conserto"><span>Depois de outro conserto</span></label>
+                    <label><input type="radio" name="causa" value="Esquentava muito"><span>Esquentava muito</span></label>
+                    <label><input type="radio" name="causa" value="Não sei dizer"><span>Não sei dizer</span></label>
+                </div>
+            </fieldset>
+            <button type="submit">Continuar no WhatsApp</button>
+            <p class="pedido-nota">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+        </form>
     </section>
 
     <section class="diferenciais" id="sobre">
@@ -1014,7 +1052,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="passos" id="como-funciona">
         <h2>Como funciona</h2>
         <ol>
-            <li><strong>Conte o defeito</strong><span>Chame no WhatsApp e diga o que está acontecendo.</span></li>
+            <li><strong>Conte o defeito</strong><span>Escolha o aparelho aqui no site e diga o que aconteceu.</span></li>
             <li><strong>Traga ou envie</strong><span>Recebemos em Mairiporã e pelos Correios, de todo o Brasil.</span></li>
             <li><strong>Aprove o orçamento</strong><span>Sai em até 3 dias úteis após a chegada. Só começamos depois do seu ok.</span></li>
             <li><strong>Receba funcionando</strong><span>Testado e com garantia. Se não tiver conserto, você não paga pelo serviço.</span></li>
@@ -1422,5 +1460,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         });
     </script>
 
+    <script>
+    // Pedido de orçamento: escolhe o aparelho, conta o defeito e abre o WhatsApp com a mensagem pronta.
+    // Nada fica salvo no site. Sem JavaScript, os botões abrem o WhatsApp direto.
+    (function () {
+        var form = document.getElementById('pedido');
+        if (!form) return;
+        var campo = document.getElementById('pedido-defeito');
+        var erro = document.getElementById('pedido-erro');
+        var botoes = document.querySelectorAll('.aparelhos-grade a');
+        var aparelho = '';
+
+        function limparErro() { erro.textContent = ''; campo.removeAttribute('aria-invalid'); }
+
+        botoes.forEach(function (b) {
+            b.addEventListener('click', function (e) {
+                e.preventDefault();
+                aparelho = b.dataset.nome || b.textContent.trim();
+                botoes.forEach(function (x) { x.classList.toggle('escolhido', x === b); });
+                document.getElementById('pedido-aparelho').textContent = aparelho;
+                form.hidden = false;
+                limparErro();
+                document.getElementById('pedido-titulo').focus({ preventScroll: true });
+                form.scrollIntoView({ block: 'start' });
+            });
+        });
+        campo.addEventListener('input', limparErro);
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var defeito = campo.value.trim();
+            if (!defeito) {
+                erro.textContent = 'Conte em poucas palavras o que está acontecendo.';
+                campo.setAttribute('aria-invalid', 'true');
+                campo.focus();
+                return;
+            }
+            var causa = form.querySelector('input[name="causa"]:checked');
+            var texto = 'Olá! Vim do site e quero um orçamento.\n\n*Aparelho:* ' + aparelho +
+                '\n*O que está acontecendo:* ' + defeito +
+                (causa ? '\n*Como começou:* ' + causa.value : '');
+            var url = 'https://api.whatsapp.com/send/?phone=5511962318906&text=' + encodeURIComponent(texto);
+            var aba = window.open(url, '_blank');
+            if (aba) { aba.opener = null; } else { window.location.href = url; }
+        });
+    })();
+    </script>
 </body>
 </html>
