@@ -800,6 +800,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     clip: rect(0, 0, 0, 0);
     border: 0;
 }
+    
+        /* ============== FAIXA FRANKENSTEIN MOD ============== */
+        .faixa-frank { position:relative; background:#0b0b0d; color:#fff; overflow:hidden; }
+        .faixa-frank img { display:block; width:100%; height:480px; object-fit:cover; object-position:right center; }
+        .faixa-frank-texto { position:absolute; top:0; bottom:0; left:0; width:48%; max-width:660px; padding:0 20px 0 50px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; }
+        .faixa-frank-texto h2 { font-size:42px; line-height:1.15; color:#fff; }
+        .faixa-frank-texto p { font-size:18px; line-height:1.6; color:#e6e6ea; }
+        .faixa-frank-texto small { font-size:12px; color:#a9a9b2; }
+        .faixa-frank .faixa-frank-btn { position:static; transform:none; display:inline-block; }
+        @media (max-width: 1000px) {
+            .faixa-frank img { height:auto; max-height:460px; object-position:center; }
+            .faixa-frank-texto { position:static; width:auto; padding:28px 20px 36px; gap:14px; }
+            .faixa-frank-texto h2 { font-size:30px; }
+        }
     </style>
 </head>
 <body>
@@ -864,11 +878,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
         </div>
     </section>
-    <section class="cta-section" id="frankenstein">
-        <div class="cta-container">
-            <h2>⭐ Frankenstein Mod para PS3</h2>
-            <p>Seu PS3 Fat que roda jogos de PS2, com um chip que esquenta menos. Mais de 50 consoles feitos desde 2023 e 6 meses de garantia.</p>
-            <a href="frankenstein-mod.html" class="btn">Entenda o serviço</a>
+    <section class="faixa-frank" id="frankenstein">
+        <picture>
+            <source media="(max-width: 1000px)" srcset="img/frankenstein-celular.webp">
+            <img src="img/frankenstein-largo.webp" alt="Console aberto na bancada, com a placa à mostra">
+        </picture>
+        <div class="faixa-frank-texto">
+            <h2>Frankenstein Mod para PS3</h2>
+            <p>Menos calor no seu PS3 Fat que roda jogos de PS2. Mais de 50 consoles feitos e 6 meses de garantia.</p>
+            <a href="frankenstein-mod.html" class="btn faixa-frank-btn">Entenda o serviço</a>
+            <small>Imagem ilustrativa</small>
         </div>
     </section>
     <section class="diferenciais" id="sobre">
