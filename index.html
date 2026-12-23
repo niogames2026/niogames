@@ -842,30 +842,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="carousel-container">
             <!-- SLIDE 1 -->
             <div class="carousel-slide active">
-                <img src="https://i.imgur.com/llyOfmK.png" alt="Banner Nio Games 1">
-            </div>
-
-            <!-- SLIDE 2 - EDITE A IMAGEM AQUI -->
-            <div class="carousel-slide">
-                <img src="https://imgur.com/WJs7CiN.png" alt="Banner Nio Games 2">
-            </div>
-
-            <!-- SLIDE 3 - EDITE A IMAGEM AQUI -->
-            <div class="carousel-slide">
-                <img src="https://imgur.com/9rFYPNo.png" alt="Banner Nio Games 3">
-            </div>
-
-            <!-- SLIDE 4 - EDITE A IMAGEM AQUI -->
-            <div class="carousel-slide">
-                <img src="https://imgur.com/9FaujtE.png" alt="Banner Nio Games 4">
-            </div>
-
-            <!-- INDICADORES DO CARROSSEL -->
-            <div class="carousel-indicators">
-                <span class="carousel-dot active" onclick="currentSlide(1)"></span>
-                <span class="carousel-dot" onclick="currentSlide(2)"></span>
-                <span class="carousel-dot" onclick="currentSlide(3)"></span>
-                <span class="carousel-dot" onclick="currentSlide(4)"></span>
+                <img src="https://i.imgur.com/llyOfmK.png" alt="Nio Games: assistência de games">
             </div>
 
             <!-- BOTÕES FIXOS -->
@@ -885,6 +862,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a href="produtos.html" class="btn btn-secundario">
                 Conheça Nossos Serviços
             </a>
+        </div>
+    </section>
+    <section class="cta-section" id="frankenstein">
+        <div class="cta-container">
+            <h2>⭐ Frankenstein Mod para PS3</h2>
+            <p>Seu PS3 Fat que roda jogos de PS2, com um chip que esquenta menos. Mais de 50 consoles feitos desde 2023 e 6 meses de garantia.</p>
+            <a href="frankenstein-mod.html" class="btn">Entenda o serviço</a>
         </div>
     </section>
     <section class="diferenciais" id="sobre">
@@ -1240,46 +1224,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </footer>
 
     <script>
-        // ============== CARROSSEL AUTOMÁTICO ==============
-        let currentSlideIndex = 1;
-        let slideInterval;
-
-        function showSlide(n) {
-            const slides = document.querySelectorAll('.carousel-slide');
-            const dots = document.querySelectorAll('.carousel-dot');
-
-            if (n > slides.length) {
-                currentSlideIndex = 1;
-            }
-            if (n < 1) {
-                currentSlideIndex = slides.length;
-            }
-
-            slides.forEach(slide => slide.classList.remove('active'));
-            dots.forEach(dot => dot.classList.remove('active'));
-
-            slides[currentSlideIndex - 1].classList.add('active');
-            dots[currentSlideIndex - 1].classList.add('active');
-        }
-
-        function currentSlide(n) {
-            clearInterval(slideInterval);
-            currentSlideIndex = n;
-            showSlide(currentSlideIndex);
-            autoSlide();
-        }
-
-        function autoSlide() {
-            slideInterval = setInterval(() => {
-                currentSlideIndex++;
-                showSlide(currentSlideIndex);
-            }, 5000); // Troca a imagem a cada 5 segundos
-        }
-
-        // Inicia o carrossel automaticamente
-        showSlide(currentSlideIndex);
-        autoSlide();
-
         // ============== ABERTO / FECHADO (horário de Brasília, seg-sex 10h-18h; feriados e recessos em DIAS_FECHADOS) ==============
         // Dias úteis em que a loja não abre (ano-mês-dia)
         const DIAS_FECHADOS = ['2026-12-24', '2026-12-25', '2026-12-30', '2026-12-31', '2027-01-01'];
