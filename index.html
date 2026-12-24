@@ -867,7 +867,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p class="abertura-frase">A <strong>Nio Games</strong> é uma empresa especializada em <strong>conserto de videogames</strong>, notebooks e PCs, com <strong>laboratório próprio</strong> em Mairiporã.</p>
                 <p class="abertura-apoio">Desde 2010. Recebemos equipamentos de todo o Brasil.</p>
                 <div class="abertura-botoes">
-                    <a href="#aparelho" class="abertura-btn">Solicitar Orçamento</a>
+                    <a data-abre-escolha href="#aparelho" class="abertura-btn">Solicitar Orçamento</a>
                     <a href="produtos.html" class="abertura-btn abertura-btn-2">Conheça Nossos Serviços</a>
                 </div>
             </div>
@@ -959,7 +959,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="passos" id="como-funciona">
         <h2>Como funciona</h2>
         <ol>
-            <li><strong>Conte o defeito</strong><span>Toque em <a href="#aparelho">Solicitar Orçamento</a>, escolha o aparelho e diga o que aconteceu.</span></li>
+            <li><strong>Conte o defeito</strong><span>Toque em <a data-abre-escolha href="#aparelho">Solicitar Orçamento</a>, escolha o aparelho e diga o que aconteceu.</span></li>
             <li><strong>Traga ou envie</strong><span>Recebemos em Mairiporã e pelos Correios, de todo o Brasil.</span></li>
             <li><strong>Aprove o orçamento</strong><span>Sai em até 3 dias úteis após a chegada. Só começamos depois do seu ok.</span></li>
             <li><strong>Receba funcionando</strong><span>Testado e com garantia. Se não tiver conserto, você não paga pelo serviço.</span></li>
@@ -1353,7 +1353,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             secao.scrollIntoView({ block: 'start' });
             document.getElementById('aparelho-titulo').focus({ preventScroll: true });
         }
-        document.querySelectorAll('a[href="#aparelho"]').forEach(function (a) {
+        document.querySelectorAll('[data-abre-escolha]').forEach(function (a) {
             a.addEventListener('click', function (e) { e.preventDefault(); abrirEscolha(); });
         });
         if (location.hash === '#aparelho') abrirEscolha();
