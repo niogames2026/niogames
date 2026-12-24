@@ -216,94 +216,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             color: var(--cor-destaque);
         }
 
-        /* ============== HERO SECTION COM CARROSSEL ============== */
-        .hero {
-            position: relative;
-            width: 100%;
-            overflow: hidden;
-            background: #0f172a;
-            padding: 0;
-            height: auto;
-        }
-
-        .carousel-container {
-            position: relative;
-            width: 100%;
-            overflow: hidden;
-        }
-
-        .carousel-slide {
-            display: none;
-            width: 100%;
-        }
-
-        .carousel-slide.active {
-            display: block;
-            animation: fadeIn 0.8s;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-
-        .carousel-slide img {
-            width: 100%;
-            display: block;
-            object-fit: cover;
-        }
-
-        /* Indicadores do carrossel */
-        .carousel-indicators {
-            position: absolute;
-            bottom: 20px;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            gap: 10px;
-            z-index: 5;
-        }
-
-        .carousel-dot {
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.5);
-            cursor: pointer;
-            transition: all 0.3s;
-            border: 2px solid rgba(255, 255, 255, 0.7);
-        }
-
-        .carousel-dot.active {
-            background-color: var(--cor-destaque);
-            border-color: var(--cor-destaque);
-            width: 16px;
-            height: 16px;
-        }
-
-        .carousel-dot:hover {
-            background-color: rgba(255, 255, 255, 0.8);
-        }
-
-        /* BOTÕES FIXOS NO CARROSSEL */
-        .btn-esquerdo {
-            position: absolute;
-            left: 4%;
-            bottom: 2%;
-            z-index: 10;
-        }
-
-        .btn-direito {
-            position: absolute;
-            right: 4%;
-            bottom: 2%;
-            z-index: 10;
-        }
-
-        .hero-buttons-mobile {
-            display: none;
-        }
-
         /* ============== SEÇÃO DE DIFERENCIAIS ============== */
         .diferenciais {
             padding: 60px 20px;
@@ -652,26 +564,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         /* ============== RESPONSIVIDADE ============== */
         @media (max-width: 860px) {
-            
-            .hero .btn-esquerdo, 
-            .hero .btn-direito {
-                display: none !important;
-            }
-
-            .hero-buttons-mobile {
-                display: flex;
-                flex-direction: column;
-                gap: 12px;
-                padding: 15px 20px;
-                background-color: #0f172a;
-            }
-
-            .hero-buttons-mobile .btn {
-                width: 100%;
-                display: block;
-                box-sizing: border-box;
-            }
-
             nav ul {
                 gap: 10px;
                 font-size: 13px;
@@ -704,21 +596,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
             .redes-sociais {
                 justify-content: center;
-            }
-
-            .carousel-indicators {
-                bottom: 10px;
-                gap: 6px;
-            }
-
-            .carousel-dot {
-                width: 10px;
-                height: 10px;
-            }
-
-            .carousel-dot.active {
-                width: 14px;
-                height: 14px;
             }
         }
         /* ============== ANTES E DEPOIS ============== */
@@ -815,31 +692,41 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             .faixa-frank-texto h2 { font-size:30px; }
         }
     
-        /* ============== CARROSSEL DO TOPO ============== */
-        .hero .carousel-container { display:grid; aspect-ratio:2.394; }
-        .hero .carousel-slide, .hero .carousel-slide.active { grid-area:1/1; display:block; position:relative; min-height:0; height:100%; animation:none; transition:opacity .8s, visibility .8s; }
-        .hero .carousel-slide { opacity:0; visibility:hidden; }
-        .hero .carousel-slide.active { opacity:1; visibility:visible; }
-        .hero .carousel-slide img { width:100%; height:100%; object-fit:cover; }
-        .hero .slide-frank { color:#fff; text-decoration:none; }
-        .hero .slide-frank img { position:absolute; inset:0; object-position:right center; }
-        .slide-frank-texto { position:absolute; left:4%; top:14%; width:42%; display:flex; flex-direction:column; align-items:flex-start; gap:clamp(6px,1.4vw,20px); }
-        .slide-frank-texto strong { font-size:clamp(19px,3.9vw,66px); line-height:1.12; }
-        .slide-frank-sub { font-size:clamp(15px,1.6vw,26px); line-height:1.45; color:#e6e6ea; }
-        .slide-frank-texto em { font-style:normal; font-weight:700; font-size:clamp(13px,1.5vw,22px); color:#ffd166; }
-        .hero .carousel-indicators { position:static; transform:none; justify-content:center; align-items:center; gap:4px; padding:4px 0; }
-        .hero .carousel-dot, .hero .carousel-dot.active { width:32px; height:32px; padding:0; border:0; background:none; display:grid; place-items:center; }
-        .hero .carousel-dot::before { content:""; width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,.45); }
-        .hero .carousel-dot.active::before { width:14px; height:14px; background:var(--cor-destaque); }
-        @media (max-width: 768px) { .slide-frank-sub { display:none; } .slide-frank-texto { top:0; bottom:0; justify-content:center; } }
-    
+        /* ============== ABERTURA: LOGO E FRASE DA EMPRESA ============== */
+        .abertura { background:radial-gradient(ellipse 55% 85% at 76% 50%, #0d2c5c 0%, #0a1730 55%, #080f20 100%); color:#fff; }
+        .abertura-dentro { max-width:1200px; min-height:min(560px, 72vh); margin:0 auto; padding:56px 20px; display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; gap:64px; }
+        .abertura-frase { font-size:clamp(25px,3vw,40px); font-weight:400; line-height:1.32; text-wrap:pretty; }
+        .abertura-frase strong { font-weight:700; }
+        .abertura-apoio { margin-top:18px; font-size:18px; line-height:1.5; color:#c3cde0; text-wrap:balance; }
+        .abertura-botoes { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+        .abertura-btn { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:10px 26px; border:2px solid #c42b48; border-radius:6px; background:#c42b48; color:#fff; font-size:17px; font-weight:600; text-decoration:none; transition:background .2s, border-color .2s; }
+        .abertura-btn:hover { background:#a82039; border-color:#a82039; }
+        .abertura-btn-2 { background:transparent; border-color:#8fa0c0; }
+        .abertura-btn-2:hover { background:rgba(255,255,255,.1); border-color:#fff; }
+        .abertura-btn:focus-visible { outline:3px solid #7cc7ff; outline-offset:3px; }
+        .abertura-logo { display:block; width:100%; max-width:400px; height:auto; justify-self:center; }
+        .nio-agua { animation:nio-agua 6s linear infinite; }
+        .nio-brilho { stroke-dasharray:calc(var(--l) * 1px) 200px; stroke-dashoffset:calc(var(--l) * .5px + 9px); opacity:.13; animation:nio-brilho 7s ease-in-out infinite; }
+        .nio-brilho-2 { animation-delay:1.6s; }
+        @keyframes nio-agua { to { transform:translateX(-160px); } }
+        @keyframes nio-brilho { 0% { stroke-dashoffset:calc(var(--l) * .5px + 9px); } 45%, 100% { stroke-dashoffset:calc(var(--l) * .5px - 109px); } }
+        @media (prefers-reduced-motion: reduce) { .nio-agua, .nio-brilho { animation:none; } }
+        @media (max-width: 768px) {
+            .abertura { background:radial-gradient(ellipse 90% 45% at 50% 20%, #0d2c5c 0%, #0a1730 60%, #080f20 100%); }
+            .abertura-dentro { grid-template-columns:1fr; min-height:0; padding:32px 20px 36px; gap:26px; }
+            .abertura-logo { order:-1; max-width:210px; }
+            .abertura-texto { text-align:center; }
+            .abertura-apoio { margin-top:12px; font-size:16px; }
+            .abertura-botoes { margin-top:24px; flex-direction:column; }
+        }
+
         /* ============== ANTES E DEPOIS ============== */
-        .slide-ps5 { background:#0b0b0d; }
-        .hero .slide-ps5 .slide-ps5-fotos { position:absolute; right:0; top:0; bottom:0; width:52%; display:grid; grid-template-columns:1fr 1fr; gap:3px; }
-        .slide-ps5-fotos > span, .antes-depois-fotos > span { position:relative; display:block; overflow:hidden; }
-        .hero .slide-ps5 .slide-ps5-fotos img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
-        .slide-ps5-fotos b, .antes-depois-fotos b { position:absolute; left:8px; top:8px; padding:4px 10px; border-radius:6px; background:#c42b48; color:#fff; font-size:clamp(12px,1.4vw,20px); line-height:1.3; }
-        .slide-ps5-fotos b.ok, .antes-depois-fotos b.ok { background:#147a46; }
+
+
+        .antes-depois-fotos > span { position:relative; display:block; overflow:hidden; }
+
+        .antes-depois-fotos b { position:absolute; left:8px; top:8px; padding:4px 10px; border-radius:6px; background:#c42b48; color:#fff; font-size:clamp(12px,1.4vw,20px); line-height:1.3; }
+        .antes-depois-fotos b.ok { background:#147a46; }
         .antes-depois { max-width:900px; margin:0 auto 40px; padding:0 20px; }
         .antes-depois-fotos { display:grid; grid-template-columns:1fr 1fr; gap:6px; border-radius:10px; overflow:hidden; }
         .antes-depois img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; }
@@ -922,60 +809,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </header>
 
-    <!-- ============== HERO COM CARROSSEL ============== -->
-    <section class="hero" id="home">
-        <div class="carousel-container">
-            <!-- SLIDE 1 -->
-            <div class="carousel-slide active">
-                <img src="https://i.imgur.com/llyOfmK.png" alt="Nio Games: assistência de games">
+    <!-- ============== ABERTURA: LOGO E FRASE DA EMPRESA ============== -->
+    <section class="abertura" id="home">
+        <div class="abertura-dentro">
+            <div class="abertura-texto">
+                <p class="abertura-frase">A <strong>Nio Games</strong> é uma empresa especializada em <strong>conserto de videogames</strong>, notebooks e PCs, com <strong>laboratório próprio</strong> em Mairiporã.</p>
+                <p class="abertura-apoio">Desde 2010. Recebemos equipamentos de todo o Brasil.</p>
+                <div class="abertura-botoes">
+                    <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="abertura-btn" target="_blank" rel="noopener">Solicitar Orçamento</a>
+                    <a href="produtos.html" class="abertura-btn abertura-btn-2">Conheça Nossos Serviços</a>
+                </div>
             </div>
-
-            <!-- SLIDE 2 -->
-            <a class="carousel-slide slide-frank" href="frankenstein-mod.html" tabindex="-1">
-                <img src="img/frankenstein-bancada-largo.webp" alt="">
-                <span class="slide-frank-texto">
-                    <strong>Frankenstein Mod para PS3</strong>
-                    <span class="slide-frank-sub">RSX de 40 nm, menos calor e 6 meses de garantia.</span>
-                    <em>Entenda o serviço →</em>
-                </span>
-            </a>
-
-            <!-- SLIDE 3 -->
-            <a class="carousel-slide slide-frank slide-ps5" href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do site e quero um orçamento de limpeza do meu PS5." target="_blank" rel="noopener" tabindex="-1">
-                <span class="slide-ps5-fotos">
-                    <span><img src="img/ps5-limpeza-antes.webp" alt="Ventoinha de PS5 cheia de poeira"><b>Antes</b></span>
-                    <span><img src="img/ps5-limpeza-depois.webp" alt="A mesma ventoinha limpa"><b class="ok">Depois</b></span>
-                </span>
-                <span class="slide-frank-texto">
-                    <strong>Limpeza completa de PS5</strong>
-                    <span class="slide-frank-sub">Este console passou pela nossa bancada. E o seu, como está?</span>
-                    <em>Pedir orçamento →</em>
-                </span>
-            </a>
-
-            <!-- BOTÕES FIXOS -->
-            <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="btn btn-esquerdo" target="_blank">
-                Solicitar Orçamento
-            </a>
-            
-            <a href="produtos.html" class="btn btn-secundario btn-direito">
-                Conheça Nossos Serviços
-            </a>
-        </div>
-
-        <div class="carousel-indicators">
-            <button type="button" class="carousel-dot active" aria-label="Ver banner 1"></button>
-            <button type="button" class="carousel-dot" aria-label="Ver banner 2"></button>
-            <button type="button" class="carousel-dot" aria-label="Ver banner 3"></button>
-        </div>
-
-        <div class="hero-buttons-mobile">
-            <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="btn" target="_blank">
-                Solicitar Orçamento
-            </a>
-            <a href="produtos.html" class="btn btn-secundario">
-                Conheça Nossos Serviços
-            </a>
+            <svg class="abertura-logo" viewBox="195 245 965 690" role="img" aria-label="Logo da Nio Games">
+                <defs>
+                    <linearGradient id="nio-azul" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0cc4ff"/><stop offset="1" stop-color="#0a7bf5"/></linearGradient>
+                    <linearGradient id="nio-prata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd3da"/></linearGradient>
+                    <path id="nio-arco-cima" d="M434 357 C520 305 660 262 800 262 C1000 262 1141 338 1141 440 C1141 510 1085 572 993 614 L996 549 C1048 520 1081 480 1077 436 C1070 350 940 291 780 291 C640 291 520 318 434 357 Z"/>
+                    <path id="nio-arco-baixo" d="M476 308 C320 372 210 465 210 575 C210 715 380 804 595 804 C740 804 880 760 973 700 L973 628 C870 700 740 750 595 750 C400 750 263 670 263 545 C263 450 345 370 476 308 Z"/>
+                    <clipPath id="nio-arcos"><use href="#nio-arco-cima"/><use href="#nio-arco-baixo"/></clipPath>
+                    <clipPath id="nio-miolo"><ellipse cx="839" cy="520" rx="79" ry="89"/></clipPath>
+                </defs>
+                <g fill="url(#nio-azul)"><use href="#nio-arco-cima"/><use href="#nio-arco-baixo"/></g>
+                <g clip-path="url(#nio-arcos)" fill="none" stroke="#ffffff" stroke-width="90">
+                    <path class="nio-brilho" style="--l:16" pathLength="100" d="M455 330 C250 420 215 520 236 610 C270 740 430 780 595 778 C760 775 880 725 985 660"/>
+                    <path class="nio-brilho" style="--l:13" pathLength="100" d="M455 330 C250 420 215 520 236 610 C270 740 430 780 595 778 C760 775 880 725 985 660"/>
+                    <path class="nio-brilho" style="--l:10" pathLength="100" d="M455 330 C250 420 215 520 236 610 C270 740 430 780 595 778 C760 775 880 725 985 660"/>
+                    <path class="nio-brilho" style="--l:7" pathLength="100" d="M455 330 C250 420 215 520 236 610 C270 740 430 780 595 778 C760 775 880 725 985 660"/>
+                    <path class="nio-brilho" style="--l:4" pathLength="100" d="M455 330 C250 420 215 520 236 610 C270 740 430 780 595 778 C760 775 880 725 985 660"/>
+                    <path class="nio-brilho nio-brilho-2" style="--l:16" pathLength="100" d="M1000 585 C1100 530 1130 450 1095 390 C1030 290 900 275 790 276 C660 278 540 305 430 357"/>
+                    <path class="nio-brilho nio-brilho-2" style="--l:13" pathLength="100" d="M1000 585 C1100 530 1130 450 1095 390 C1030 290 900 275 790 276 C660 278 540 305 430 357"/>
+                    <path class="nio-brilho nio-brilho-2" style="--l:10" pathLength="100" d="M1000 585 C1100 530 1130 450 1095 390 C1030 290 900 275 790 276 C660 278 540 305 430 357"/>
+                    <path class="nio-brilho nio-brilho-2" style="--l:7" pathLength="100" d="M1000 585 C1100 530 1130 450 1095 390 C1030 290 900 275 790 276 C660 278 540 305 430 357"/>
+                    <path class="nio-brilho nio-brilho-2" style="--l:4" pathLength="100" d="M1000 585 C1100 530 1130 450 1095 390 C1030 290 900 275 790 276 C660 278 540 305 430 357"/>
+                </g>
+                <g clip-path="url(#nio-miolo)"><path class="nio-agua" fill="#1f9cf0" d="M600 538 q40 -18 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 V640 H600 Z"/></g>
+                <g fill="url(#nio-prata)">
+                    <path d="M396 395 H424 Q431 395 435 402 L555 566 V404 Q555 395 564 395 H591 Q600 395 600 404 V634 Q600 643 591 643 H562 Q555 643 551 637 L432 474 V634 Q432 643 423 643 H396 Q387 643 387 634 V404 Q387 395 396 395 Z"/>
+                    <path d="M649 465 H678 Q687 465 687 474 V634 Q687 643 678 643 H649 Q640 643 640 634 V474 Q640 465 649 465 Z"/>
+                    <circle cx="664" cy="412" r="26"/>
+                    <path fill-rule="evenodd" d="M839 393 a126 127 0 1 0 .1 0 Z M839 431 a79 89 0 1 1 -.1 0 Z"/>
+                </g>
+                <g fill="none" stroke="#e9ebef" stroke-width="12" stroke-linejoin="round">
+                    <path d="M320 919 V867 L375 913 V861"/><path d="M405 861 V919"/>
+                    <path d="M446 867 H492 Q502 867 502 877 V903 Q502 913 492 913 H446 Q436 913 436 903 V877 Q436 867 446 867 Z"/>
+                    <path d="M644 867 H586 Q576 867 576 877 V903 Q576 913 586 913 H640 V890 H608"/>
+                    <path d="M655 919 L691 867 L727 919 M671 902 H711"/>
+                    <path d="M748 919 V867 L783 901 L818 867 V919"/>
+                    <path d="M906 867 H848 V913 H906 M848 890 H900"/>
+                    <path d="M985 867 H939 Q929 867 929 878.500 Q929 890 939 890 H974 Q984 890 984 901.500 Q984 913 974 913 H927"/>
+                </g>
+            </svg>
         </div>
     </section>
     <section class="promessa">
@@ -1422,33 +1305,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </footer>
 
     <script>
-        // ============== CARROSSEL DO TOPO ==============
-        (function () {
-            const area = document.querySelector('.hero .carousel-container');
-            const slides = [...document.querySelectorAll('.hero .carousel-slide')];
-            const dots = [...document.querySelectorAll('.hero .carousel-dot')];
-            const TEMPO = 5000; // tempo de cada banner, em milissegundos
-            let atual = 0, relogio;
-            function mostrar(n) {
-                atual = (n + slides.length) % slides.length;
-                slides.forEach((el, i) => el.classList.toggle('active', i === atual));
-                dots.forEach((el, i) => el.classList.toggle('active', i === atual));
-                slides.forEach((el, i) => { if (el.tagName === 'A') el.tabIndex = i === atual ? 0 : -1; });
-            }
-            function ligar() {
-                clearInterval(relogio);
-                if (!matchMedia('(prefers-reduced-motion: reduce)').matches) relogio = setInterval(() => mostrar(atual + 1), TEMPO);
-            }
-            dots.forEach((el, i) => el.addEventListener('click', () => { mostrar(i); ligar(); }));
-            let inicioX = null;
-            area.addEventListener('touchstart', e => { inicioX = e.touches[0].clientX; }, { passive: true });
-            area.addEventListener('touchend', e => {
-                const d = e.changedTouches[0].clientX - inicioX;
-                if (Math.abs(d) > 40) { mostrar(atual + (d < 0 ? 1 : -1)); ligar(); }
-            });
-            ligar();
-        })();
-
         // ============== ABERTO / FECHADO (horário de Brasília, seg-sex 10h-18h; feriados e recessos em DIAS_FECHADOS) ==============
         // Dias úteis em que a loja não abre (ano-mês-dia)
         const DIAS_FECHADOS = ['2026-12-24', '2026-12-25', '2026-12-30', '2026-12-31', '2027-01-01'];
