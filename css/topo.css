@@ -1,12 +1,24 @@
+/* Letra, cores e ícones de todo o site */
+@font-face { font-family:'Exo 2'; src:url('../fonts/exo2.woff2') format('woff2'); font-weight:100 900; font-display:swap; }
+html body, html body button, html body input, html body textarea { font-family:'Exo 2','Segoe UI',system-ui,sans-serif; }
+.ic { width:1.25em; height:1.25em; fill:none; stroke:#0b63ce; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; vertical-align:-.25em; }
+.estrelas { display:inline-flex; gap:2px; vertical-align:-.12em; }
+.ic-estrela { width:1em; height:1em; fill:#f2ab1c; stroke:#f2ab1c; stroke-width:1.5; stroke-linejoin:round; vertical-align:-.12em; }
+html body footer { background:#1a1a2e; color:#fff; }
+html body .banner p { color:#dbe3f0; }
+html body footer .footer-bottom, html body footer .footer-bottom p { color:#b4bccb; }
+.vitrine-img-box .ic { stroke:#7cc7ff; }
+html body footer .footer-col h4, html body footer .footer-col a:hover { color:#7cc7ff; }
+
 /* Cabeçalho único do site */
-header.topo { background:#fff; padding:0; box-shadow:0 2px 10px rgba(15,23,42,.10); position:sticky; top:0; z-index:100; font-family:'Inter',system-ui,sans-serif; }
+header.topo { background:#fff; padding:0; box-shadow:0 2px 10px rgba(15,23,42,.10); position:sticky; top:0; z-index:100; font-family:inherit; }
 header.topo .topo-linha { max-width:1200px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:28px; }
 header.topo .topo-logo { display:flex; align-items:center; gap:10px; margin-right:auto; min-height:46px; color:#1a1a2e; font-size:20px; font-weight:700; text-decoration:none; white-space:nowrap; }
 header.topo .topo-logo img { width:46px; height:46px; object-fit:contain; }
 header.topo nav ul { display:flex; flex-wrap:nowrap; justify-content:center; gap:26px; list-style:none; margin:0; padding:0; }
 header.topo nav a { display:flex; align-items:center; min-height:44px; color:#1a1a2e; font-size:15px; font-weight:600; text-decoration:none; white-space:nowrap; border-bottom:3px solid transparent; border-top:3px solid transparent; }
-header.topo nav a:hover { color:#c42b48; }
-header.topo nav a[aria-current] { color:#c42b48; border-bottom-color:#e94560; }
+header.topo nav a:hover { color:#0b63ce; }
+header.topo nav a[aria-current] { color:#0b63ce; border-bottom-color:#0b63ce; }
 header.topo .topo-zap { display:flex; align-items:center; min-height:44px; padding:0 18px; border-radius:6px; background:#25d366; color:#0b2e17; font-size:15px; font-weight:700; text-decoration:none; white-space:nowrap; }
 header.topo a:focus-visible { outline:3px solid #1d4ed8; outline-offset:2px; }
 @media (max-width: 860px) {

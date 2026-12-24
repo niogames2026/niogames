@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         :root {
             --cor-primaria: #1a1a2e;
             --cor-secundaria: #16213e;
-            --cor-destaque: #e94560;
+            --cor-destaque: #0b63ce;
             --cor-fundo: #f0f2f5;
             --cor-texto: #333333;
             --cor-texto-claro: #666666;
@@ -100,7 +100,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .vitrine-card:hover { transform: translateY(-4px); box-shadow: var(--sombra-forte); }
         
         .vitrine-img-box { background-color: var(--cor-primaria); width: 100%; height: 160px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
-        .vitrine-img-box::before { content: ''; position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(45deg, rgba(233,69,96,0.15) 0%, rgba(26,26,46,0.5) 100%); z-index: 1; }
+        .vitrine-img-box::before { content: ''; position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(45deg, rgba(11,99,206,0.15) 0%, rgba(26,26,46,0.5) 100%); z-index: 1; }
         .vitrine-img-box span { position: relative; z-index: 2; font-size: 55px; }
 
         .vitrine-info { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between; }
@@ -325,11 +325,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             }
         }
 </style>
-    <link rel="stylesheet" href="css/topo.css">
+    <link rel="preload" href="fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/topo.css?v=2">
 </head>
 <body>
 <!-- AVISO DE RECESSO: some sozinho em 04/01/2027 (horário de Brasília) -->
-<div id="aviso-recesso" hidden style="background:#ffe08a; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
+<div id="aviso-recesso" hidden style="background:#dfeafa; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
     <strong>Recesso de fim de ano:</strong> fechado de 24 a 27/12 e de 30/12 a 03/01. Abrimos normalmente em 28 e 29/12 e voltamos em 04/01/2027. Vai enviar um aparelho? Combine a data antes pelo WhatsApp.
 </div>
 <script>
@@ -364,7 +365,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section class="produtos-grid">
         <div class="produto-card">
             <div class="produto-info">
-                <h3>⭐ Premium: Frankenstein Mod para PS3</h3>
+                <h3><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg> Premium: Frankenstein Mod para PS3</h3>
                 <p>Para PS3 Fat que roda jogos de PS2: trocamos o chip de vídeo antigo por um mais novo, que esquenta menos. Mais de 50 consoles feitos e 6 meses de garantia.</p>
                 <a href="frankenstein-mod.html" class="btn-solicitar">Entenda o Serviço</a>
             </div>
@@ -372,7 +373,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="produto-card">
             <div class="produto-info">
-                <h3>🎮 Manutenção de PlayStation 5 e Xbox Series X/S</h3>
+                <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11" /><line x1="8" x2="8" y1="9" y2="13" /><line x1="15" x2="15.01" y1="12" y2="12" /><line x1="18" x2="18.01" y1="10" y2="10" /><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg> Manutenção de PlayStation 5 e Xbox Series X/S</h3>
                 <p>Limpeza completa com troca de metal líquido / pasta térmica premium, reparo de fontes, troca de conectores HDMI e conserto de leitores de disco.</p>
                 <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Gostaria de consultar disponibilidade e fazer um orçamento para Manutenção de Consoles de Nova Geração." class="btn-solicitar">Consultar Disponibilidade</a>
             </div>
@@ -380,7 +381,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="produto-card">
             <div class="produto-info">
-                <h3>🕹️ Reparo de Controles (Drift e Botões)</h3>
+                <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="6" x="3" y="15" rx="2" /><path d="M6 15v-2" /><path d="M12 15V9" /><circle cx="12" cy="6" r="3" /></svg> Reparo de Controles (Drift e Botões)</h3>
                 <p>Conserte o analógico puxando do seu DualSense, controle de Xbox ou Nintendo Switch. Troca de analógicos 3D mecânicos ou Hall Effect (anti-drift).</p>
                 <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Gostaria de consultar disponibilidade e fazer um orçamento para Manutenção de Controles." class="btn-solicitar">Consultar Disponibilidade</a>
             </div>
@@ -388,7 +389,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="produto-card">
             <div class="produto-info">
-                <h3>💻 Assistência Avançada em Notebooks e PCs</h3>
+                <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" /><path d="M20.054 15.987H3.946" /></svg> Assistência Avançada em Notebooks e PCs</h3>
                 <p>Formatação, remoção de vírus, recuperação de carcaças e dobradiças quebradas, upgrade de SSD NVMe e memória RAM para deixar seu PC ultra rápido.</p>
                 <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Gostaria de consultar disponibilidade e fazer um orçamento para Manutenção de Computadores/Notebooks." class="btn-solicitar">Consultar Disponibilidade</a>
             </div>
@@ -396,7 +397,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="produto-card">
             <div class="produto-info">
-                <h3>🔥 Reparo de Placas-Mãe e Reballing</h3>
+                <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></svg> Reparo de Placas-Mãe e Reballing</h3>
                 <p>Soluções complexas de microssoldagem eletrônica, análise de curto-circuito na placa, substituição de chipsets e recondicionamento geral de trilhas.</p>
                 <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Gostaria de consultar disponibilidade e fazer um orçamento para Reparo Avançado de Placas eletrônicas." class="btn-solicitar">Consultar Disponibilidade</a>
             </div>
@@ -414,7 +415,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 
                 <div class="swiper-slide">
                     <div class="vitrine-card">
-                        <div class="vitrine-img-box"><span>🎮</span></div>
+                        <div class="vitrine-img-box"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11" /><line x1="8" x2="8" y1="9" y2="13" /><line x1="15" x2="15.01" y1="12" y2="12" /><line x1="18" x2="18.01" y1="10" y2="10" /><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span></div>
                         <div class="vitrine-info">
                             <div>
                                 <span class="tag-categoria">Acessórios</span>
@@ -431,7 +432,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                 <div class="swiper-slide">
                     <div class="vitrine-card">
-                        <div class="vitrine-img-box"><span>⚡</span></div>
+                        <div class="vitrine-img-box"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg></span></div>
                         <div class="vitrine-info">
                             <div>
                                 <span class="tag-categoria">Upgrades</span>
@@ -448,7 +449,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                 <div class="swiper-slide">
                     <div class="vitrine-card">
-                        <div class="vitrine-img-box"><span>🔌</span></div>
+                        <div class="vitrine-img-box"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h.5a2 2 0 0 1 1.6.8l.3.4A2 2 0 0 0 7 16h10a2 2 0 0 0 1.6-.8l.3-.4a2 2 0 0 1 1.6-.8h.5a1 1 0 0 0 1-1z" /><path d="M8 12h8" /></svg></span></div>
                         <div class="vitrine-info">
                             <div>
                                 <span class="tag-categoria">Cabos</span>
@@ -465,7 +466,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                 <div class="swiper-slide">
                     <div class="vitrine-card">
-                        <div class="vitrine-img-box"><span>🕹️</span></div>
+                        <div class="vitrine-img-box"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="6" x="3" y="15" rx="2" /><path d="M6 15v-2" /><path d="M12 15V9" /><circle cx="12" cy="6" r="3" /></svg></span></div>
                         <div class="vitrine-info">
                             <div>
                                 <span class="tag-categoria">Consoles</span>

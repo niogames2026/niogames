@@ -123,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         :root {
             --cor-primaria: #1a1a2e;
             --cor-secundaria: #16213e;
-            --cor-destaque: #e94560;
+            --cor-destaque: #0b63ce;
             --cor-sucesso: #00d4ff;
             --cor-fundo: #f0f2f5;
             --cor-texto: #333333;
@@ -257,7 +257,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             border-radius: 10px;
             box-shadow: var(--sombra);
             transition: all 0.3s;
-            border-left: 4px solid var(--cor-destaque);
         }
 
         .card:hover {
@@ -342,7 +341,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         /* ============== SEÇÃO DE CTA ============== */
         .cta-section {
             padding: 60px 20px;
-            background: linear-gradient(135deg, var(--cor-destaque) 0%, var(--cor-primaria) 100%);
+            background: #0a1c3d;
             color: var(--cor-branco);
             text-align: center;
         }
@@ -386,7 +385,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             padding: 25px;
             border-radius: 8px;
             text-align: center;
-            border-top: 3px solid var(--cor-destaque);
         }
 
         .contato-item-icon {
@@ -702,8 +700,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .abertura-frase strong { font-weight:700; }
         .abertura-apoio { margin-top:6px; font-size:15px; line-height:1.5; color:#dbe3f0; text-wrap:balance; }
         .abertura-botoes { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px; }
-        .abertura-btn { display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:10px 26px; border:2px solid #c42b48; border-radius:6px; background:#c42b48; color:#fff; font-size:16px; font-weight:600; text-decoration:none; transition:background .2s, border-color .2s; }
-        .abertura-btn:hover { background:#a82039; border-color:#a82039; }
+        .abertura-btn { display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:10px 26px; border:2px solid #0b63ce; border-radius:6px; background:#0b63ce; color:#fff; font-size:16px; font-weight:600; text-decoration:none; transition:background .2s, border-color .2s; }
+        .abertura-btn:hover { background:#094fa6; border-color:#094fa6; }
         .abertura-btn-2 { background:rgba(6,13,30,.55); border-color:#a9b8d3; }
         .abertura-btn-2:hover { background:rgba(255,255,255,.14); border-color:#fff; }
         .abertura-btn:focus-visible { outline:3px solid #7cc7ff; outline-offset:3px; }
@@ -725,17 +723,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         .antes-depois-fotos > span { position:relative; display:block; overflow:hidden; }
 
-        .antes-depois-fotos b { position:absolute; left:8px; top:8px; padding:4px 10px; border-radius:6px; background:#c42b48; color:#fff; font-size:clamp(12px,1.4vw,20px); line-height:1.3; }
-        .antes-depois-fotos b.ok { background:#147a46; }
+        .antes-depois-fotos b { position:absolute; left:8px; top:8px; padding:4px 10px; border-radius:6px; background:#1a1a2e; color:#fff; font-size:clamp(12px,1.4vw,20px); line-height:1.3; }
+        .antes-depois-fotos b.ok { background:#0b63ce; }
         .antes-depois { max-width:900px; margin:0 auto 40px; padding:0 20px; }
         .antes-depois-fotos { display:grid; grid-template-columns:1fr 1fr; gap:6px; border-radius:10px; overflow:hidden; }
         .antes-depois img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; }
         .antes-depois figcaption { margin-top:12px; text-align:center; font-size:15px; line-height:1.5; color:#555; }
     
         /* ============== PROMESSA, APARELHOS E PASSOS ============== */
-        .promessa { background:#0b5d36; color:#fff; padding:20px; text-align:center; }
-        .promessa p { max-width:900px; margin:0 auto; line-height:1.45; font-size:16px; }
-        .promessa strong { display:block; font-size:clamp(21px,2.6vw,30px); line-height:1.25; margin-bottom:4px; }
+        .promessa { background:#0b58b8; color:#fff; padding:20px; text-align:center; }
+        .promessa p { max-width:900px; margin:0 auto; line-height:1.45; font-size:16px; text-wrap:balance; }
+        .promessa strong { display:block; text-wrap:balance; font-size:clamp(21px,2.6vw,30px); line-height:1.25; margin-bottom:4px; }
         .aparelhos, .passos { padding:48px 20px; text-align:center; }
         .aparelhos { background:#fff; scroll-margin-top:66px; }
         .com-js .aparelhos:not(.aberto) { display:none; }
@@ -749,8 +747,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .aparelhos > p { font-size:16px; color:#4b5160; margin-bottom:24px; }
         .aparelhos-grade { max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
         .aparelhos-grade a { display:flex; align-items:center; justify-content:center; min-height:76px; border-radius:10px; background:#1a1a2e; color:#fff; font-size:18px; font-weight:700; text-decoration:none; transition:background .2s; }
-        .aparelhos-grade a:hover { background:#c42b48; }
-        .aparelhos-grade a.escolhido { background:#c42b48; }
+        .aparelhos-grade a:hover { background:#0b63ce; }
+        .aparelhos-grade a.escolhido { background:#0b63ce; }
         .pedido { max-width:640px; margin:24px auto 0; padding:24px 20px; background:#f3f5f9; border-radius:12px; text-align:left; scroll-margin-top:130px; }
         .pedido[hidden] { display:none; }
         .pedido h3 { font-size:21px; color:#1a1a2e; margin-bottom:16px; outline:none; }
@@ -772,10 +770,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .aparelhos-grade a:focus-visible { outline:3px solid #1d4ed8; outline-offset:3px; }
         .passos ol { max-width:1100px; margin:28px auto 0; padding:0; list-style:none; counter-reset:p; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:left; }
         .passos li { counter-increment:p; }
-        .passos li::before { content:counter(p); display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:#c42b48; color:#fff; font-size:20px; font-weight:700; margin-bottom:12px; }
+        .passos li::before { content:counter(p); display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:#0b63ce; color:#fff; font-size:20px; font-weight:700; margin-bottom:12px; }
         .passos li strong { display:block; font-size:19px; color:var(--cor-primaria); margin-bottom:4px; }
         .passos li span { display:block; font-size:16px; line-height:1.5; color:#4b5160; }
-        .passos li a { color:#b3223f; font-weight:600; }
+        .passos li a { color:#0b63ce; font-weight:600; }
         @media (max-width: 768px) {
             .aparelhos-grade { grid-template-columns:repeat(2,1fr); }
             .aparelhos-grade a { min-height:64px; font-size:18px; }
@@ -783,13 +781,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             .passos li { display:grid; grid-template-columns:44px 1fr; column-gap:16px; }
             .passos li::before { grid-row:1 / span 2; margin:0; }
         }
+    
+        /* ============== NÚMEROS E ACABAMENTO ============== */
+        #sobre .secao-titulo { margin-bottom:28px; }
+        .numeros { list-style:none; margin:0 0 44px; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:center; }
+        .numeros strong { display:block; font-size:46px; font-weight:700; line-height:1.1; color:#0b63ce; }
+        .numeros span { display:block; max-width:210px; margin:6px auto 0; font-size:16px; line-height:1.4; color:#4b5160; text-wrap:balance; }
+        .card { box-shadow:none; }
+        .card:hover { box-shadow:none; transform:none; }
+        .card-icon { font-size:32px; line-height:1; }
+        .card p { font-size:16px; line-height:1.6; color:#4b5160; }
+        .contato-item-icon { font-size:28px; line-height:1; }
+        .video-grid { margin-top:0; }
+        .cta-section.cta-avaliar { background:#e7effa; color:#1a1a2e; }
+        @media (max-width: 768px) { .numeros { grid-template-columns:1fr 1fr; gap:24px 12px; } .numeros strong { font-size:38px; } .numeros span { font-size:15px; } }
     </style>
-    <link rel="stylesheet" href="css/topo.css">
+    <link rel="preload" href="fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/topo.css?v=2">
 </head>
 <body>
     <script>document.documentElement.classList.add("com-js");</script>
 <!-- AVISO DE RECESSO: some sozinho em 04/01/2027 (horário de Brasília) -->
-<div id="aviso-recesso" hidden style="background:#ffe08a; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
+<div id="aviso-recesso" hidden style="background:#dfeafa; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
     <strong>Recesso de fim de ano:</strong> fechado de 24 a 27/12 e de 30/12 a 03/01. Abrimos normalmente em 28 e 29/12 e voltamos em 04/01/2027. Vai enviar um aparelho? Combine a data antes pelo WhatsApp.
 </div>
 <script>
@@ -927,29 +940,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="diferenciais-container">
             <div class="secao-titulo">
                 <h2>Especialistas em PS5, PS4, PS3 e Xbox</h2>
-                <p>Desde 2010: começamos no Centro de São Paulo e hoje temos laboratório próprio em Mairiporã. Recebemos equipamentos de todo o Brasil. Nota 4,8 no Google.</p>
-            </div>
+                </div>
+            <ul class="numeros">
+                <li><strong>2010</strong><span>ano em que começamos, no Centro de São Paulo</span></li>
+                <li><strong>4,8</strong><span>nossa nota no Google</span></li>
+                <li><strong>+300</strong><span>avaliações positivas no Google</span></li>
+                <li><strong>+50</strong><span>PS3 com Frankenstein Mod</span></li>
+            </ul>
             <div class="cards-grid">
                 <div class="card">
-                    <div class="card-icon">⚡</div>
+                    <div class="card-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></svg></div>
                     <h3>Orçamento sem compromisso</h3>
                     <p>Conte o defeito pelo WhatsApp. Você recebe o orçamento em até 3 dias úteis após a chegada do aparelho.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">🛡️</div>
+                    <div class="card-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></div>
                     <h3>Garantia de 90 dias</h3>
                     <p>Todo reparo tem 90 dias de garantia contra defeitos relacionados ao serviço. No Frankenstein Mod para PS3, são 6 meses.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">🔧</div>
+                    <div class="card-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></svg></div>
                     <h3>Reparo avançado de placa</h3>
                     <p>Microssolda, troca de conector HDMI, reballing, metal líquido do PS5 e DELID no PS3.</p>
                 </div>
 
                 <div class="card">
-                    <div class="card-icon">💳</div>
+                    <div class="card-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /><path d="M6 14h2" /></svg></div>
                     <h3>Pix ou cartão</h3>
                     <p>Pague por Pix ou por link de pagamento no cartão, enviado no seu WhatsApp.</p>
                 </div>
@@ -993,7 +1011,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="google-rating">
-        ⭐⭐⭐⭐⭐ 4.8/5 no Google
+        <span class="estrelas" role="img" aria-label="5 estrelas"><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span> 4,8 de 5 no Google
     </div>
 
     <a href="https://share.google/SivExUGEXmYKPniCw" class="btn" target="_blank">
@@ -1003,7 +1021,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="review-card">
 
     <div class="review-item">
-        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="stars"><span class="estrelas" role="img" aria-label="5 estrelas"><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span></div>
         <h4>Andre Rogerio Rd</h4>
         <p>
             Ótimo trabalho e custo benefício.
@@ -1014,7 +1032,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <hr>
 
     <div class="review-item">
-        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="stars"><span class="estrelas" role="img" aria-label="5 estrelas"><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span></div>
         <h4>Adeilson Borges</h4>
         <p>
             Profissionais atenciosos, gostei do resultado final do serviço prestado!
@@ -1064,6 +1082,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
     </div>
+    </section>
         <section class="video-section">
 
     <div class="video-grid">
@@ -1103,7 +1122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Qual é a garantia dos serviços?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Todos os serviços realizados possuem garantia de 90 dias contra defeitos relacionados ao reparo. No Frankenstein Mod para PS3, a garantia é de 6 meses. Consulte nossa página de Devoluções e Garantia para mais detalhes.
@@ -1113,7 +1132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Como solicitar um orçamento?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Você pode entrar em contato conosco por WhatsApp, telefone ou presencialmente. Basta descrever o problema do seu equipamento e faremos um diagnóstico completo.
@@ -1123,7 +1142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Qual é o prazo do orçamento?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Enviamos o orçamento em até 3 dias úteis após a chegada do aparelho ao nosso laboratório em Mairiporã. É sem compromisso, e o conserto só começa depois da sua aprovação.
@@ -1133,7 +1152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Qual é o horário de funcionamento?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Funcionamos das 10:00 às 18:00, de segunda a sexta-feira. Você pode agendar um atendimento entrando em contato via WhatsApp ou telefone.
@@ -1143,7 +1162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Quais são as formas de pagamento?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Aceitamos Pix e cartão. No cartão, enviamos um link de pagamento pelo WhatsApp.
@@ -1153,7 +1172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Vocês atendem outras cidades e estados?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Sim! Recebemos equipamentos de todo o Brasil. Antes de enviar, fale conosco pelo WhatsApp para combinar o envio, a embalagem e o orçamento. O frete de ida e volta é por conta do cliente. Se precisar usar a garantia do reparo, nós pagamos os fretes.
@@ -1163,7 +1182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>E se o aparelho não tiver conserto?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Você não paga pelo serviço. Se enviou de outra cidade, só o frete fica por sua conta.
@@ -1173,7 +1192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="faq-item">
                 <div class="faq-pergunta">
                     <span>Fazem atendimento remoto?</span>
-                    <span class="faq-icon">▼</span>
+                    <span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                 </div>
                 <div class="faq-resposta">
                     Sim! Para problemas de software, limpeza de vírus e suporte técnico básico, realizamos atendimento remoto com segurança total. Entre em contato para mais informações.
@@ -1199,32 +1218,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="contato-grid">
                 <div class="contato-item">
-                    <div class="contato-item-icon">📱</div>
+                    <div class="contato-item-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></div>
                     <h3>WhatsApp</h3>
                     <a href="https://api.whatsapp.com/send/?phone=5511962318906" target="_blank">(11) 96231-8906</a>
                 </div>
 
                 <div class="contato-item">
-                    <div class="contato-item-icon">📞</div>
+                    <div class="contato-item-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></div>
                     <h3>Telefone</h3>
                     <p>(11) 96231-8906</p>
                 </div>
 
                 <div class="contato-item">
-                    <div class="contato-item-icon">📍</div>
+                    <div class="contato-item-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></div>
                     <h3>Localização</h3>
                     <p>Rua Cascudo, 91<br>Barreiro, Mairiporã - SP</p>
                 </div>
 
                 <div class="contato-item">
-                    <div class="contato-item-icon">🕐</div>
+                    <div class="contato-item-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg></div>
                     <h3>Horário</h3>
                     <p>Seg-Sex: 10:00-18:00<br><span id="status-loja"></span></p>
                 </div>
             </div>
         </div>
     </section>
-<section class="cta-section">
+<section class="cta-section cta-avaliar">
     <div class="cta-container">
         <h2>Gostou do nosso atendimento?</h2>
         <p>Sua avaliação ajuda outras pessoas a encontrarem uma assistência técnica de confiança.</p>
@@ -1232,7 +1251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="https://g.page/r/CWJGwovLtrXCEAI/review"
            class="btn"
            target="_blank">
-            ⭐ Avaliar no Google
+            <svg class="ic-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg> Avaliar no Google
         </a>
     </div>
 </section>

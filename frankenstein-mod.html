@@ -58,7 +58,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <style>
         :root {
             --cor-primaria: #1a1a2e;
-            --cor-destaque: #e94560;
+            --cor-destaque: #0b63ce;
             --cor-fundo: #f0f2f5;
             --cor-texto: #333333;
             --cor-texto-claro: #666666;
@@ -290,11 +290,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .fk-video { position:relative; padding-top:56.25%; background:#1a1a2e; border-radius:8px; overflow:hidden; }
         .fk-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
     </style>
-    <link rel="stylesheet" href="css/topo.css">
+    <link rel="preload" href="fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/topo.css?v=2">
 </head>
 <body>
 <!-- AVISO DE RECESSO: some sozinho em 04/01/2027 (horário de Brasília) -->
-<div id="aviso-recesso" hidden style="background:#ffe08a; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
+<div id="aviso-recesso" hidden style="background:#dfeafa; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
     <strong>Recesso de fim de ano:</strong> fechado de 24 a 27/12 e de 30/12 a 03/01. Abrimos normalmente em 28 e 29/12 e voltamos em 04/01/2027. Vai enviar um aparelho? Combine a data antes pelo WhatsApp.
 </div>
 <script>
@@ -336,10 +337,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <h2>O que muda no seu console</h2>
         <div class="fk-grid">
-            <div><h3>🌡️ Menos calor</h3><p>O chip novo gasta menos energia e esquenta menos.</p></div>
-            <div><h3>🎮 PS2 preservado</h3><p>A troca mantém a compatibilidade com jogos de PS2 que o seu modelo já tem.</p></div>
-            <div><h3>🛠️ Mais confiável</h3><p>Sai o chip antigo, um dos pontos fracos dos primeiros PS3.</p></div>
-            <div><h3>🛡️ 6 meses de garantia</h3><p>O dobro da garantia dos nossos outros reparos.</p></div>
+            <div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0" /></svg> Menos calor</h3><p>O chip novo gasta menos energia e esquenta menos.</p></div>
+            <div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11" /><line x1="8" x2="8" y1="9" y2="13" /><line x1="15" x2="15.01" y1="12" y2="12" /><line x1="18" x2="18.01" y1="10" y2="10" /><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg> PS2 preservado</h3><p>A troca mantém a compatibilidade com jogos de PS2 que o seu modelo já tem.</p></div>
+            <div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg> Mais confiável</h3><p>Sai o chip antigo, um dos pontos fracos dos primeiros PS3.</p></div>
+            <div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg> 6 meses de garantia</h3><p>O dobro da garantia dos nossos outros reparos.</p></div>
         </div>
         <p class="fk-nota">O mod não aumenta os gráficos nem o desempenho dos jogos. O ganho é em temperatura e confiabilidade.</p>
 
@@ -385,23 +386,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <h2>Dúvidas comuns</h2>
         <div class="faq-item">
-            <div class="faq-pergunta"><span>Resolve toda luz amarela?</span><span class="faq-icon">▼</span></div>
+            <div class="faq-pergunta"><span>Resolve toda luz amarela?</span><span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
             <div class="faq-resposta">Não. O serviço troca o RSX e os capacitores, que são causas comuns, mas o defeito também pode estar na fonte, no processador ou em outra parte da placa. Por isso avaliamos o console antes e só indicamos o mod se ele fizer sentido.</div>
         </div>
         <div class="faq-item">
-            <div class="faq-pergunta"><span>Posso fazer com o PS3 ainda funcionando?</span><span class="faq-icon">▼</span></div>
+            <div class="faq-pergunta"><span>Posso fazer com o PS3 ainda funcionando?</span><span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
             <div class="faq-resposta">Sim, como prevenção. Mas é um serviço avançado na placa, e toda troca de chip tem risco. Explicamos tudo antes de você decidir.</div>
         </div>
         <div class="faq-item">
-            <div class="faq-pergunta"><span>Perco meus jogos e saves?</span><span class="faq-icon">▼</span></div>
+            <div class="faq-pergunta"><span>Perco meus jogos e saves?</span><span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
             <div class="faq-resposta">Se o console ainda liga, faça backup antes de enviar. Se não liga, avise que os saves são importantes para você.</div>
         </div>
         <div class="faq-item">
-            <div class="faq-pergunta"><span>Tem garantia?</span><span class="faq-icon">▼</span></div>
+            <div class="faq-pergunta"><span>Tem garantia?</span><span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
             <div class="faq-resposta">Sim! O Frankenstein Mod tem garantia de 6 meses, contados da entrega do console.</div>
         </div>
         <div class="faq-item">
-            <div class="faq-pergunta"><span>Atendem fora de Mairiporã?</span><span class="faq-icon">▼</span></div>
+            <div class="faq-pergunta"><span>Atendem fora de Mairiporã?</span><span class="faq-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
             <div class="faq-resposta">Sim, recebemos PS3 de todo o Brasil. O frete de ida e volta é por conta do cliente. Na garantia, nós pagamos os fretes.</div>
         </div>
 
