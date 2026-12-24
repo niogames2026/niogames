@@ -737,7 +737,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .promessa p { max-width:900px; margin:0 auto; line-height:1.45; font-size:16px; }
         .promessa strong { display:block; font-size:clamp(21px,2.6vw,30px); line-height:1.25; margin-bottom:4px; }
         .aparelhos, .passos { padding:48px 20px; text-align:center; }
-        .aparelhos { background:#fff; }
+        .aparelhos { background:#fff; scroll-margin-top:66px; }
+        .com-js .aparelhos:not(.aberto) { display:none; }
+        .aparelhos.aberto { animation:aparelhos-entra .35s ease-out; }
+        .aparelhos h2 { outline:none; }
+        @keyframes aparelhos-entra { from { opacity:0; } }
+        @media (max-width: 860px) { .aparelhos { scroll-margin-top:98px; } }
+        @media (prefers-reduced-motion: reduce) { .aparelhos.aberto { animation:none; } }
         .passos { background:#f0f2f5; }
         .aparelhos h2, .passos h2 { color:var(--cor-primaria); font-size:clamp(25px,3vw,34px); line-height:1.25; margin-bottom:8px; }
         .aparelhos > p { font-size:16px; color:#4b5160; margin-bottom:24px; }
@@ -769,6 +775,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .passos li::before { content:counter(p); display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:#c42b48; color:#fff; font-size:20px; font-weight:700; margin-bottom:12px; }
         .passos li strong { display:block; font-size:19px; color:var(--cor-primaria); margin-bottom:4px; }
         .passos li span { display:block; font-size:16px; line-height:1.5; color:#4b5160; }
+        .passos li a { color:#b3223f; font-weight:600; }
         @media (max-width: 768px) {
             .aparelhos-grade { grid-template-columns:repeat(2,1fr); }
             .aparelhos-grade a { min-height:64px; font-size:18px; }
@@ -780,6 +787,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="stylesheet" href="css/topo.css">
 </head>
 <body>
+    <script>document.documentElement.classList.add("com-js");</script>
 <!-- AVISO DE RECESSO: some sozinho em 04/01/2027 (horário de Brasília) -->
 <div id="aviso-recesso" hidden style="background:#ffe08a; color:#1a1a2e; text-align:center; padding:12px 16px; font-size:15px; line-height:1.5;">
     <strong>Recesso de fim de ano:</strong> fechado de 24 a 27/12 e de 30/12 a 03/01. Abrimos normalmente em 28 e 29/12 e voltamos em 04/01/2027. Vai enviar um aparelho? Combine a data antes pelo WhatsApp.
@@ -859,7 +867,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p class="abertura-frase">A <strong>Nio Games</strong> é uma empresa especializada em <strong>conserto de videogames</strong>, notebooks e PCs, com <strong>laboratório próprio</strong> em Mairiporã.</p>
                 <p class="abertura-apoio">Desde 2010. Recebemos equipamentos de todo o Brasil.</p>
                 <div class="abertura-botoes">
-                    <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="abertura-btn" target="_blank" rel="noopener">Solicitar Orçamento</a>
+                    <a href="#aparelho" class="abertura-btn">Solicitar Orçamento</a>
                     <a href="produtos.html" class="abertura-btn abertura-btn-2">Conheça Nossos Serviços</a>
                 </div>
             </div>
@@ -870,7 +878,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
 
     <section class="aparelhos" id="aparelho">
-        <h2>Qual aparelho está com problema?</h2>
+        <h2 id="aparelho-titulo" tabindex="-1">Qual aparelho está com problema?</h2>
         <p>Toque no aparelho e conte o que aconteceu.</p>
         <div class="aparelhos-grade">
             <a href="https://api.whatsapp.com/send/?phone=5511962318906&amp;text=Ol%C3%A1%21%20Vim%20do%20site.%20Meu%20PS5%20est%C3%A1%20com%20problema.%20O%20defeito%20%C3%A9%3A%20" target="_blank" rel="noopener">PS5</a>
@@ -951,7 +959,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="passos" id="como-funciona">
         <h2>Como funciona</h2>
         <ol>
-            <li><strong>Conte o defeito</strong><span>Escolha o aparelho aqui no site e diga o que aconteceu.</span></li>
+            <li><strong>Conte o defeito</strong><span>Toque em <a href="#aparelho">Solicitar Orçamento</a>, escolha o aparelho e diga o que aconteceu.</span></li>
             <li><strong>Traga ou envie</strong><span>Recebemos em Mairiporã e pelos Correios, de todo o Brasil.</span></li>
             <li><strong>Aprove o orçamento</strong><span>Sai em até 3 dias úteis após a chegada. Só começamos depois do seu ok.</span></li>
             <li><strong>Receba funcionando</strong><span>Testado e com garantia. Se não tiver conserto, você não paga pelo serviço.</span></li>
@@ -1334,10 +1342,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <script>
     // Pedido de orçamento: escolhe o aparelho, conta o defeito e abre o WhatsApp com a mensagem pronta.
+    // A escolha do aparelho fica escondida até tocar em "Solicitar Orçamento" (links para #aparelho).
     // Nada fica salvo no site. Sem JavaScript, os botões abrem o WhatsApp direto.
     (function () {
         var form = document.getElementById('pedido');
         if (!form) return;
+        var secao = document.getElementById('aparelho');
+        function abrirEscolha() {
+            secao.classList.add('aberto');
+            secao.scrollIntoView({ block: 'start' });
+            document.getElementById('aparelho-titulo').focus({ preventScroll: true });
+        }
+        document.querySelectorAll('a[href="#aparelho"]').forEach(function (a) {
+            a.addEventListener('click', function (e) { e.preventDefault(); abrirEscolha(); });
+        });
+        if (location.hash === '#aparelho') abrirEscolha();
         var campo = document.getElementById('pedido-defeito');
         var erro = document.getElementById('pedido-erro');
         var botoes = document.querySelectorAll('.aparelhos-grade a');
