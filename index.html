@@ -693,18 +693,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
     
         /* ============== ABERTURA: LOGO E FRASE DA EMPRESA ============== */
-        .abertura { background:radial-gradient(ellipse 55% 85% at 76% 50%, #0d2c5c 0%, #0a1730 55%, #080f20 100%); color:#fff; }
-        .abertura-dentro { max-width:1200px; min-height:min(560px, 72vh); margin:0 auto; padding:56px 20px; display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; gap:64px; }
-        .abertura-frase { font-size:clamp(25px,3vw,40px); font-weight:400; line-height:1.32; text-wrap:pretty; }
+        .abertura { position:relative; overflow:hidden; background:#070e1e; color:#fff; }
+        .abertura-fundo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+        .abertura::after { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 52% 80% at 50% 50%, rgba(6,13,30,.86) 0%, rgba(6,13,30,.72) 50%, rgba(6,13,30,.14) 100%); }
+        .abertura-dentro { position:relative; z-index:1; max-width:760px; margin:0 auto; padding:48px 20px 52px; text-align:center; }
+        .abertura-logo { display:block; width:250px; height:auto; margin:0 auto 26px; }
+        .abertura-frase { font-size:22px; font-weight:400; line-height:1.45; text-wrap:balance; }
         .abertura-frase strong { font-weight:700; }
-        .abertura-apoio { margin-top:18px; font-size:18px; line-height:1.5; color:#c3cde0; text-wrap:balance; }
-        .abertura-botoes { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
-        .abertura-btn { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:10px 26px; border:2px solid #c42b48; border-radius:6px; background:#c42b48; color:#fff; font-size:17px; font-weight:600; text-decoration:none; transition:background .2s, border-color .2s; }
+        .abertura-apoio { margin-top:10px; font-size:16px; line-height:1.5; color:#cdd7e8; text-wrap:balance; }
+        .abertura-botoes { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px; }
+        .abertura-btn { display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:10px 26px; border:2px solid #c42b48; border-radius:6px; background:#c42b48; color:#fff; font-size:16px; font-weight:600; text-decoration:none; transition:background .2s, border-color .2s; }
         .abertura-btn:hover { background:#a82039; border-color:#a82039; }
-        .abertura-btn-2 { background:transparent; border-color:#8fa0c0; }
-        .abertura-btn-2:hover { background:rgba(255,255,255,.1); border-color:#fff; }
+        .abertura-btn-2 { background:rgba(6,13,30,.55); border-color:#a9b8d3; }
+        .abertura-btn-2:hover { background:rgba(255,255,255,.14); border-color:#fff; }
         .abertura-btn:focus-visible { outline:3px solid #7cc7ff; outline-offset:3px; }
-        .abertura-logo { display:block; width:100%; max-width:400px; height:auto; justify-self:center; }
         .nio-agua { animation:nio-agua 6s linear infinite; }
         .nio-brilho { stroke-dasharray:calc(var(--l) * 1px) 200px; stroke-dashoffset:calc(var(--l) * .5px + 9px); opacity:.13; animation:nio-brilho 7s ease-in-out infinite; }
         .nio-brilho-2 { animation-delay:1.6s; }
@@ -712,12 +714,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         @keyframes nio-brilho { 0% { stroke-dashoffset:calc(var(--l) * .5px + 9px); } 45%, 100% { stroke-dashoffset:calc(var(--l) * .5px - 109px); } }
         @media (prefers-reduced-motion: reduce) { .nio-agua, .nio-brilho { animation:none; } }
         @media (max-width: 768px) {
-            .abertura { background:radial-gradient(ellipse 90% 45% at 50% 20%, #0d2c5c 0%, #0a1730 60%, #080f20 100%); }
-            .abertura-dentro { grid-template-columns:1fr; min-height:0; padding:32px 20px 36px; gap:26px; }
-            .abertura-logo { order:-1; max-width:210px; }
-            .abertura-texto { text-align:center; }
-            .abertura-apoio { margin-top:12px; font-size:16px; }
-            .abertura-botoes { margin-top:24px; flex-direction:column; }
+            .abertura-dentro { padding:32px 20px 34px; }
+            .abertura-logo { width:180px; margin-bottom:20px; }
+            .abertura-frase { font-size:19px; }
+            .abertura-botoes { margin-top:22px; flex-direction:column; }
         }
 
         /* ============== ANTES E DEPOIS ============== */
@@ -811,15 +811,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- ============== ABERTURA: LOGO E FRASE DA EMPRESA ============== -->
     <section class="abertura" id="home">
+        <picture class="abertura-fundo">
+            <source media="(max-width: 768px)" srcset="img/abertura-bancada-celular.webp">
+            <img src="img/abertura-bancada.webp" alt="" fetchpriority="high">
+        </picture>
         <div class="abertura-dentro">
-            <div class="abertura-texto">
-                <p class="abertura-frase">A <strong>Nio Games</strong> é uma empresa especializada em <strong>conserto de videogames</strong>, notebooks e PCs, com <strong>laboratório próprio</strong> em Mairiporã.</p>
-                <p class="abertura-apoio">Desde 2010. Recebemos equipamentos de todo o Brasil.</p>
-                <div class="abertura-botoes">
-                    <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="abertura-btn" target="_blank" rel="noopener">Solicitar Orçamento</a>
-                    <a href="produtos.html" class="abertura-btn abertura-btn-2">Conheça Nossos Serviços</a>
-                </div>
-            </div>
             <svg class="abertura-logo" viewBox="195 245 965 690" role="img" aria-label="Logo da Nio Games">
                 <defs>
                     <linearGradient id="nio-azul" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0cc4ff"/><stop offset="1" stop-color="#0a7bf5"/></linearGradient>
@@ -859,6 +855,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <path d="M985 867 H939 Q929 867 929 878.500 Q929 890 939 890 H974 Q984 890 984 901.500 Q984 913 974 913 H927"/>
                 </g>
             </svg>
+            <div class="abertura-texto">
+                <p class="abertura-frase">A <strong>Nio Games</strong> é uma empresa especializada em <strong>conserto de videogames</strong>, notebooks e PCs, com <strong>laboratório próprio</strong> em Mairiporã.</p>
+                <p class="abertura-apoio">Desde 2010. Recebemos equipamentos de todo o Brasil.</p>
+                <div class="abertura-botoes">
+                    <a href="https://api.whatsapp.com/send/?phone=5511962318906&text=Olá! Vim do seu site e gostaria de solicitar um orçamento para uma solução de assistência técnica!" class="abertura-btn" target="_blank" rel="noopener">Solicitar Orçamento</a>
+                    <a href="produtos.html" class="abertura-btn abertura-btn-2">Conheça Nossos Serviços</a>
+                </div>
+            </div>
         </div>
     </section>
     <section class="promessa">
