@@ -1,0 +1,74 @@
+/* Agente Nio: mascote de ajuda */
+.agente-nio, .agente-nio * { box-sizing:border-box; }
+.agente-nio [hidden] { display:none !important; }
+.agente-nio button { font:inherit; font-family:'Exo 2','Segoe UI',system-ui,sans-serif; cursor:pointer; }
+.nio-robo { display:block; overflow:visible; }
+.an-abrir { position:fixed; right:18px; bottom:18px; z-index:90; display:flex; align-items:center; gap:10px; padding:0; border:0; background:none; transition:opacity .25s, transform .25s; }
+.an-bola { display:block; width:76px; height:76px; padding:7px 8px 0; border-radius:50%; overflow:hidden; background:#0d2c5c; border:3px solid #fff; box-shadow:0 4px 16px rgba(8,15,32,.35); }
+.an-bola .nio-robo { width:100%; height:100%; }
+.rosto .nr-braco { display:none; }
+.an-balao { padding:9px 14px; border-radius:14px 14px 2px 14px; background:#fff; color:#1a1a2e; font-size:16px; font-weight:600; box-shadow:0 3px 14px rgba(8,15,32,.25); transition:opacity .3s; }
+.visto .an-balao { opacity:0; visibility:hidden; transition:opacity .3s, visibility 0s .3s; }
+.an-abrir:hover .an-balao, .an-abrir:focus-visible .an-balao { opacity:1; visibility:visible; }
+.recolhido .an-abrir { opacity:0; visibility:hidden; transform:translateY(20px); }
+.an-painel { position:fixed; right:18px; bottom:18px; z-index:120; display:flex; flex-direction:column; width:380px; max-height:min(660px, calc(100vh - 36px)); max-height:min(660px, calc(100dvh - 36px)); border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 12px 44px rgba(8,15,32,.4); font-family:'Exo 2','Segoe UI',system-ui,sans-serif; color:#1a1a2e; text-align:left; animation:an-entra .22s ease-out; }
+.an-topo { flex:none; position:relative; display:flex; align-items:flex-end; gap:6px; height:138px; padding:0 14px; background:#0b1f45; color:#fff; }
+.an-toque { flex:none; align-self:flex-end; width:128px; height:132px; padding:2px 0 0; border:0; background:none; overflow:hidden; }
+.an-toque .nio-robo { width:117px; height:130px; margin:0 auto; }
+.an-topo > div { align-self:center; }
+.an-topo strong { display:block; font-size:22px; line-height:1.2; outline:none; }
+.an-topo span { display:block; margin-top:4px; font-size:15px; line-height:1.35; color:#c9d8f0; }
+.an-fechar { position:absolute; top:6px; right:6px; width:44px; height:44px; padding:10px; border:0; border-radius:8px; background:none; }
+.an-fechar svg { display:block; width:24px; height:24px; stroke:#fff; stroke-width:2.2; stroke-linecap:round; }
+.an-fechar:hover { background:rgba(255,255,255,.14); }
+.an-conversa { flex:1 1 auto; min-height:104px; overflow-y:auto; overscroll-behavior:contain; padding:16px 14px; display:flex; flex-direction:column; gap:10px; background:#eef3fa; }
+.agente-nio .an-conversa p { max-width:88%; margin:0; padding:10px 13px; border-radius:12px; font-size:16px; line-height:1.45; }
+.agente-nio .an-fala { align-self:flex-start; background:#fff; color:#1a1a2e; border-top-left-radius:2px !important; }
+.agente-nio .an-cliente { align-self:flex-end; background:#0b63ce; color:#fff; border-top-right-radius:2px !important; }
+.an-fala a { color:#0b63ce; font-weight:700; }
+.an-perguntas { flex:none; display:flex; flex-wrap:wrap; gap:7px; padding:12px 14px 4px; }
+.an-perguntas button { min-height:40px; padding:7px 12px; border:1px solid #8fa8cc; border-radius:8px; background:#fff; color:#0a4fa6; font-size:15px; font-weight:600; }
+.an-perguntas button:hover { background:#e7effa; }
+.an-acoes { flex:none; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px 14px 14px; }
+.an-acoes a { display:flex; align-items:center; justify-content:center; min-height:46px; padding:6px 8px; border-radius:8px; font-size:15px; font-weight:700; line-height:1.2; text-align:center; text-decoration:none; }
+.an-orcamento { background:#0b63ce; color:#fff; }
+.an-orcamento:hover { background:#094fa6; }
+.an-zap { background:#25d366; color:#0b2e17; }
+.agente-nio button:focus-visible, .agente-nio a:focus-visible { outline:3px solid #1d4ed8; outline-offset:2px; }
+.an-topo button:focus-visible { outline-color:#7cc7ff; outline-offset:-3px; }
+
+/* Robô */
+.nr-gorro { display:none; }
+.natal .nr-gorro { display:inline; }
+.natal .nr-antena, .nr-feliz, .nr-boca { display:none; }
+.falando .inteiro .nr-boca { display:inline; transform-box:fill-box; transform-origin:center; animation:an-boca .26s ease-in-out infinite alternate; }
+.falando .inteiro .nr-sorriso, .feliz .inteiro .nr-olhos { display:none; }
+.feliz .inteiro .nr-feliz { display:inline; }
+.nr-olhos { transform-box:fill-box; transform-origin:center; animation:an-pisca 4.6s infinite; }
+.nr-cabeca { transform-origin:359px 726px; animation:an-cabeca 5s ease-in-out infinite; }
+.nr-braco { transform-origin:552px 828px; }
+.nr-mao { transform-origin:662px 700px; }
+.falando .nr-mao, .feliz .nr-mao { animation:an-aceno .42s ease-in-out infinite alternate; }
+.feliz .inteiro .nr-cabeca { animation:an-pula .4s ease-out 2; }
+@keyframes an-entra { from { opacity:0; transform:translateY(14px); } }
+@keyframes an-boca { from { transform:scaleY(.35); } to { transform:scaleY(1.1); } }
+@keyframes an-pisca { 0%, 93%, 100% { transform:scaleY(1); } 96% { transform:scaleY(.1); } }
+@keyframes an-cabeca { 0%, 100% { transform:rotate(-2deg); } 50% { transform:rotate(2deg); } }
+@keyframes an-aceno { from { transform:rotate(-14deg); } to { transform:rotate(16deg); } }
+@keyframes an-pula { 50% { transform:translateY(-16px) rotate(3deg); } }
+@media (max-width: 480px) {
+    .an-abrir { right:12px; bottom:12px; }
+    .an-bola { width:68px; height:68px; }
+    .an-painel { left:8px; right:8px; bottom:8px; width:auto; max-height:calc(100vh - 16px); max-height:calc(100dvh - 16px); }
+}
+/* Tela baixa: perguntas em uma linha que desliza, para a resposta caber */
+@media (max-height: 760px) {
+    .an-topo { height:112px; }
+    .an-toque { width:104px; height:108px; }
+    .an-toque .nio-robo { width:95px; height:106px; }
+    .an-conversa { min-height:210px; }
+    .an-perguntas { flex-wrap:nowrap; overflow-x:auto; padding-bottom:8px; scrollbar-width:thin; }
+    .an-perguntas button { flex:none; }
+}
+@media (prefers-reduced-motion: reduce) { .agente-nio *, .an-painel { animation:none !important; } }
+@media print { .agente-nio { display:none; } }
