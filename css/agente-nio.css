@@ -11,7 +11,7 @@
 .visto .an-balao { opacity:0; visibility:hidden; transition:opacity .3s, visibility 0s .3s; }
 .an-abrir:hover .an-balao, .an-abrir:focus-visible .an-balao { opacity:1; visibility:visible; }
 .recolhido .an-abrir { opacity:0; visibility:hidden; transform:translateY(20px); }
-.an-painel { position:fixed; right:18px; bottom:18px; z-index:120; display:flex; flex-direction:column; width:380px; max-height:min(660px, calc(100vh - 36px)); max-height:min(660px, calc(100dvh - 36px)); border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 12px 44px rgba(8,15,32,.4); font-family:'Exo 2','Segoe UI',system-ui,sans-serif; color:#1a1a2e; text-align:left; animation:an-entra .22s ease-out; }
+.an-painel { position:fixed; right:18px; bottom:18px; z-index:120; display:flex; flex-direction:column; width:380px; height:min(660px, calc(100vh - 36px)); height:min(660px, calc(100dvh - 36px)); border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 12px 44px rgba(8,15,32,.4); font-family:'Exo 2','Segoe UI',system-ui,sans-serif; color:#1a1a2e; text-align:left; animation:an-entra .22s ease-out; }
 .an-topo { flex:none; position:relative; display:flex; align-items:flex-end; gap:6px; height:138px; padding:0 14px; background:#0b1f45; color:#fff; }
 .an-toque { flex:none; align-self:flex-end; width:128px; height:132px; padding:2px 0 0; border:0; background:none; overflow:hidden; }
 .an-toque .nio-robo { width:117px; height:130px; margin:0 auto; }
@@ -22,9 +22,15 @@
 .an-fechar svg { display:block; width:24px; height:24px; stroke:#fff; stroke-width:2.2; stroke-linecap:round; }
 .an-fechar:hover { background:rgba(255,255,255,.14); }
 .an-conversa { flex:1 1 auto; min-height:104px; overflow-y:auto; overscroll-behavior:contain; padding:16px 14px; display:flex; flex-direction:column; gap:10px; background:#eef3fa; }
-.agente-nio .an-conversa p { max-width:88%; margin:0; padding:10px 13px; border-radius:12px; font-size:16px; line-height:1.45; }
+.agente-nio .an-conversa p { position:relative; flex:none; max-width:88%; margin:0; padding:10px 13px; border-radius:12px; font-size:16px; line-height:1.45; }
 .agente-nio .an-fala { align-self:flex-start; background:#fff; color:#1a1a2e; border-top-left-radius:2px !important; }
 .agente-nio .an-cliente { align-self:flex-end; background:#0b63ce; color:#fff; border-top-right-radius:2px !important; }
+.an-leitor { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.an-fala i { display:inline-block; width:8px; height:8px; margin:0 5px 0 0; border-radius:50%; background:#6d87ad; animation:an-ponto .9s ease-in-out infinite; }
+.an-fala i:nth-child(2) { animation-delay:.15s; }
+.an-fala i:nth-child(3) { animation-delay:.3s; margin-right:0; }
+.an-fala.escrevendo > span:first-child::after { content:""; display:inline-block; width:2px; height:1em; margin-left:2px; vertical-align:-.15em; background:#0b63ce; }
+@keyframes an-ponto { 0%, 60%, 100% { transform:none; opacity:.5; } 30% { transform:translateY(-4px); opacity:1; } }
 .an-fala a { color:#0b63ce; font-weight:700; }
 .an-perguntas { flex:none; display:flex; flex-wrap:wrap; gap:7px; padding:12px 14px 4px; }
 .an-perguntas button { min-height:40px; padding:7px 12px; border:1px solid #8fa8cc; border-radius:8px; background:#fff; color:#0a4fa6; font-size:15px; font-weight:600; }
@@ -59,7 +65,7 @@
 @media (max-width: 480px) {
     .an-abrir { right:12px; bottom:12px; }
     .an-bola { width:68px; height:68px; }
-    .an-painel { left:8px; right:8px; bottom:8px; width:auto; max-height:calc(100vh - 16px); max-height:calc(100dvh - 16px); }
+    .an-painel { left:8px; right:8px; bottom:8px; width:auto; height:min(680px, calc(100vh - 16px)); height:min(680px, calc(100dvh - 16px)); }
 }
 /* Tela baixa: perguntas em uma linha que desliza, para a resposta caber */
 @media (max-height: 760px) {

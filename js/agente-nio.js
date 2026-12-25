@@ -79,22 +79,42 @@
     document.body.appendChild(caixa);
 
     var painel = caixa.querySelector('.an-painel'), abrir = caixa.querySelector('.an-abrir'), conversa = caixa.querySelector('.an-conversa');
-    var lista = caixa.querySelector('.an-perguntas'), cumprimentou = false, falando, esperando, rindo;
+    var lista = caixa.querySelector('.an-perguntas'), cumprimentou = false, falando, terminar = null, rindo;
 
+    var semMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function descer() { conversa.scrollTop = conversa.scrollHeight; }
+    // Mostra os três pontinhos e depois escreve a resposta letra por letra.
+    // "terminar" completa a resposta na hora, se o cliente tocar em outra pergunta antes do fim.
     function fala(texto, link) {
-        var p = document.createElement('p');
-        p.className = 'an-fala';
-        p.textContent = texto;
-        if (link) {
-            var a = document.createElement('a');
-            a.href = link[1]; a.textContent = link[0];
-            p.appendChild(document.createTextNode(' ')); p.appendChild(a);
+        var p = document.createElement('p'), escrito = document.createElement('span'), leitor = document.createElement('span');
+        p.className = 'an-fala digitando';
+        escrito.setAttribute('aria-hidden', 'true');
+        escrito.innerHTML = '<i></i><i></i><i></i>';
+        leitor.className = 'an-leitor'; leitor.textContent = texto;
+        p.appendChild(escrito); p.appendChild(leitor);
+        conversa.appendChild(p); descer();
+        var n = 0;
+        function fim() {
+            clearTimeout(falando); terminar = null;
+            p.className = 'an-fala'; escrito.textContent = texto;
+            caixa.classList.remove('falando');
+            if (link) {
+                var a = document.createElement('a');
+                a.href = link[1]; a.textContent = link[0];
+                p.appendChild(document.createTextNode(' ')); p.appendChild(a);
+            }
+            descer();
         }
-        conversa.appendChild(p);
-        conversa.scrollTop = p.offsetTop - conversa.offsetTop - 60;
-        caixa.classList.add('falando');
-        clearTimeout(falando);
-        falando = setTimeout(function () { caixa.classList.remove('falando'); }, Math.min(3500, 700 + texto.length * 22));
+        function letra() {
+            if (n === 0) { p.className = 'an-fala escrevendo'; caixa.classList.add('falando'); }
+            n++;
+            escrito.textContent = texto.slice(0, n);
+            descer();
+            if (n >= texto.length) return fim();
+            falando = setTimeout(letra, /[.!?]/.test(texto[n - 1]) ? 260 : texto[n - 1] === ',' ? 110 : 20);
+        }
+        terminar = fim;
+        if (semMovimento) fim(); else falando = setTimeout(letra, 750);
     }
     function abrirPainel() {
         painel.hidden = false; abrir.hidden = true; abrir.setAttribute('aria-expanded', 'true');
@@ -110,11 +130,11 @@
         var b = document.createElement('button');
         b.type = 'button'; b.textContent = q[0];
         b.addEventListener('click', function () {
-            if (esperando) return;
+            if (terminar) terminar();
             var p = document.createElement('p');
             p.className = 'an-cliente'; p.textContent = q[0];
-            conversa.appendChild(p); conversa.scrollTop = conversa.scrollHeight;
-            esperando = setTimeout(function () { esperando = 0; fala(typeof q[1] === 'function' ? q[1]() : q[1], q[2]); }, 450);
+            conversa.appendChild(p);
+            fala(typeof q[1] === 'function' ? q[1]() : q[1], q[2]);
         });
         lista.appendChild(b);
     });
